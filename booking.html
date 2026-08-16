@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز رحلة | مصر للطيران</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>✈ مصر للطيران</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="booking.html">حجز رحلة</a></li>
+            <li><a href="flights.html">الرحلات</a></li>
+            <li><a href="destinations.html">الوجهات</a></li>
+            <li><a href="offers.html">العروض</a></li>
+            <li><a href="gallery.html">معرض الصور</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="login.html">تسجيل الدخول</a></li>
+
+        </ul>
+    </nav>
+
+</header>
+
+<section>
+
+    <h2>حجز رحلة طيران</h2>
+
+    <form class="booking-form">
+
+        <label>مدينة المغادرة</label>
+        <input type="text" placeholder="مثال: القاهرة" required>
+
+        <label>مدينة الوصول</label>
+        <input type="text" placeholder="مثال: دبي" required>
+
+        <label>تاريخ الذهاب</label>
+        <input type="date" required>
+
+        <label>تاريخ العودة</label>
+        <input type="date">
+
+        <label>عدد البالغين</label>
+        <input type="number" min="1" value="1">
+
+        <label>عدد الأطفال</label>
+        <input type="number" min="0" value="0">
+
+        <label>درجة السفر</label>
+
+        <select>
+            <option>الدرجة السياحية</option>
+            <option>درجة رجال الأعمال</option>
+            <option>الدرجة الأولى</option>
+        </select>
+
+        <label>نوع الرحلة</label>
+
+        <select>
+            <option>ذهاب فقط</option>
+            <option>ذهاب وعودة</option>
+        </select>
+
+        <label>البريد الإلكتروني</label>
+        <input type="email" placeholder="example@email.com">
+
+        <label>رقم الهاتف</label>
+        <input type="tel" placeholder="01xxxxxxxxx">
+
+        <input type="submit" value="بحث عن الرحلات">
+
+    </form>
+
+</section>
+
+<section>
+
+    <h2>مميزات الحجز معنا</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>✈ أكثر من 70 وجهة</h3>
+            <p>رحلات محلية ودولية يوميًا.</p>
+        </div>
+
+        <div class="card">
+            <h3>💳 دفع آمن</h3>
+            <p>طرق دفع متعددة وآمنة.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛄 أمتعة مجانية</h3>
+            <p>حسب درجة السفر المختارة.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 جميع الحقوق محفوظة | مصر للطيران</p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+
+</html>
